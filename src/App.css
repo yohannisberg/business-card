@@ -1,0 +1,34 @@
+main {
+  background: #23252C;
+}
+main .wrapper {
+  max-width: 317px;
+}
+
+main .wrapper .img-wrapper {
+  width: 100%;
+}
+main .wrapper .img-wrapper img {
+  width: 100%;
+}
+main .wrapper .top-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+}
+main .wrapper .top-text-wrapper h1 {
+  margin: 21px 0 0 0;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 700;
+}
+main .wrapper .top-text-wrapper h2 {
+  font-size: 13px;
+  color: #F3BF99;
+  margin-top: 7px;
+}
+main .wrapper .top-text-wrapper .website {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #ffffff;
+}
